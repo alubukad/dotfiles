@@ -29,6 +29,7 @@ if status is-interactive
     abbr t tmux attach
     abbr tm-ls tmux ls
     abbr gprev git checkout -
+    abbr c claude
 
     # CMake abbrs
     abbr cmake-debug 'cmake -DCMAKE_BUILD_TYPE=Debug ../.. && cmake --build .'
